@@ -1,0 +1,9 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      { "appID": "27J57M3M6N.com.banjosite.banjo",    "paths": ["*"] },
+      { "appID": "27J57M3M6N.com.banjosite.banjodev", "paths": ["*"] }
+    ]
+  }
+}
