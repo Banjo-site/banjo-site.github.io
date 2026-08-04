@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.banjosite.banjo",
+      "sha256_cert_fingerprints": [
+        "83:AD:9A:6A:0C:04:69:A5:A4:54:A4:7A:78:60:DF:A1:E8:DD:29:AA:8E:86:6D:EE:AA:D7:15:16:29:8A:BC:E6"
+      ]
+    }
+  }
+]
