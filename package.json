@@ -1,0 +1,9 @@
+{
+  "name": "banjo-universal-links",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "generate:assetlinks": "node scripts/generate-assetlinks.mjs"
+  }
+}
