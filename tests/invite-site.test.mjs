@@ -6,7 +6,7 @@ import {
   normalizeSha256Fingerprint,
 } from "../scripts/generate-assetlinks.mjs";
 
-const APP_STORE_URL = "https://apps.apple.com/app/id6756633069";
+const APP_STORE_URL = "https://apps.apple.com/us/app/banjo-ai/id6756633069";
 const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.banjosite.banjo";
 const FINGERPRINT = Array.from({ length: 32 }, (_, index) =>
   index.toString(16).padStart(2, "0"),
@@ -45,6 +45,9 @@ test("landing page exposes both real stores and safe app fallback", async () => 
   assert.match(script, /myapp:\/\/invite\//);
   assert.match(script, /FBAN\|FBAV\|Instagram/);
   assert.match(script, /window\.location\.replace\(storeUrl\)/);
+  assert.match(script, /isIos \? APP_STORE_URL : PLAY_STORE_URL/);
+  assert.match(script, /\/android\/i/);
+  assert.match(script, /\/iphone\|ipad\|ipod\/i/);
   assert.doesNotMatch(script, /fetch\(|XMLHttpRequest|localStorage|document\.cookie/);
 });
 
