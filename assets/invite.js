@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const APP_STORE_URL = "https://apps.apple.com/app/id6756633069";
+  const APP_STORE_URL = "https://apps.apple.com/us/app/banjo-ai/id6756633069";
   const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.banjosite.banjo";
   const CODE_PATTERN = /^[A-Z0-9_-]{8,64}$/;
   const params = new URLSearchParams(window.location.search);
